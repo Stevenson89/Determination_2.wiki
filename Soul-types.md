@@ -1,7 +1,5 @@
 Souls are one of the Determination mod's primary features. Each pawn is generated with a randomly selected soul color and variant. Soul colors are primarily used for visual effects and are exclusive to humans. Each soul color has a number of variants that it can spawn with. These give unique bonuses that are listed below.
 
-## Soul types
-
 * Individuality (Red)
     * Friendship
         * +2 Social
